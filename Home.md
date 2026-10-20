@@ -29,3 +29,9 @@ The words “live,” “real-time,” “evolving,” and “cloud” should be
 ## Maintenance
 
 This wiki is a snapshot of the audit dated 20 October 2026. Update the relevant status page when a fix is merged and verified. Record the commit or pull request, test command, and remaining limitation; do not turn a planned capability into a “working” claim based only on design or UI.
+
+## Packages and releases
+
+- [Publish your first package](Publish-your-first-package) — GHCR setup and package status.
+- [HELLO OS GitHub Packages](https://github.com/CodesbyFebin/Hello-OS/packages)
+- [HELLO OS releases](https://github.com/CodesbyFebin/Hello-OS/releases)
