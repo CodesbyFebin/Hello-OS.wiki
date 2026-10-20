@@ -21,10 +21,13 @@ Use a clean checkout of the exact release tag. Replace 0.2.1 below with the vers
 2. Authenticate to GHCR using a local environment variable:
 
 ~~~bash
-export CR_PAT='YOUR_TOKEN'
-echo "$CR_PAT" | docker login ghcr.io -u YOUR_GITHUB_USERNAME --password-stdin
+read -rsp "GitHub token: " CR_PAT
+printf '\n'
+printf '%s' "$CR_PAT" | docker login ghcr.io -u YOUR_GITHUB_USERNAME --password-stdin
 unset CR_PAT
 ~~~
+
+Use a Docker credential helper where available. Without one, Docker may save a base64-encoded credential in its local config; log out when you are done if the host is not dedicated to publishing.
 
 3. Build both image targets from the repository root:
 
